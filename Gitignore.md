@@ -1,7 +1,3 @@
----
-author: Lingyong Sun
-title: gitignore
----
 # creare .gitignore base con gitignore.io
 
 Il modo piu' semplice per creare il file gitignore e' utilizzare il sito [gitignore.io](https://www.toptal.com/developers/gitignore), lo uso sempre da quando l'ho scoperto.
